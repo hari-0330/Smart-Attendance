@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pymongo
+face_recognition
+opencv-python
+python-multipart
+twilio
+python-dotenv
+asyncio
+threading
+requests
+pillow
+pyautogui 
