@@ -30,7 +30,6 @@ twilio_client = Client(TWILIO_SID, TWILIO_AUTH_TOKEN)
 def send_whatsapp_message(to_number: str, message: str):
     # Skip WhatsApp if credentials not configured
     if not TWILIO_SID or not TWILIO_AUTH_TOKEN or not TWILIO_WHATSAPP:
-        print("⚠️ WhatsApp disabled - Twilio credentials not configured")
         return
     
     try:
@@ -501,7 +500,7 @@ async def mark_attendance_batch(request: Request):
                     "confidence": best_confidence
                 })
         else:
-            print(f"❌ Face REJECTED: No registered student match (best distance: {best_distance:.3f}, tolerance: {tolerance}, confidence threshold: {confidence_threshold}%)")
+            print(f"❌ . (best distance: {best_distance:.3f}, tolerance: {tolerance}, confidence threshold: {confidence_threshold}%)")
 
     if recognized:
         return {"recognized": recognized}
